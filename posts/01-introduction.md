@@ -7,6 +7,7 @@ category: Guides
 tags: [guide, tutorial]
 featured: false
 draft: true
+cover: /images/example-cover.jpg
 series:
   name: "Example Guide"
   part: 1
@@ -22,6 +23,8 @@ series:
 ## Overview
 
 Short introduction to the subject.
+
+![Overview diagram](/images/overview.png)
 
 ## Prerequisites
 
