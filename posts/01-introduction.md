@@ -26,6 +26,8 @@ Short introduction to the subject.
 
 ![Overview diagram](/images/overview.png)
 
+*Optional caption.*
+
 ## Prerequisites
 
 - Item one

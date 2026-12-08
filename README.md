@@ -1,15 +1,14 @@
 # Blog Guide Template
 
-Starting point for technical blog posts and multi-part guides (similar to the Graphify documentation series).
+Starting point for technical blog posts and multi-part guides.
+
+Matches the current standard on [pooria-nek.github.io](https://pooria-nek.github.io):
+
+- Series appear as **one entry** in the blog listing (not every part)
+- Cover image + inline images supported
+- Frontmatter matches the site content collection
 
 **Use this repository as a GitHub template:** Settings → Template repository → check the box.
-
-## What you get
-
-- Ready-to-copy Markdown files with frontmatter that matches [pooria-nek.github.io](https://pooria-nek.github.io)
-- Example of a short series (3 parts)
-- Image support (cover + inline images)
-- Suggested folder layout for longer guides
 
 ## Quick start
 
@@ -22,10 +21,14 @@ Starting point for technical blog posts and multi-part guides (similar to the Gr
 
 ## Images
 
-- Cover (optional): set `cover: /images/your-cover.jpg` in the frontmatter.
-- Inline: use normal markdown `![alt](/images/your-image.png)`.
+- Cover (optional): `cover: /images/your-cover.jpg` in frontmatter
+- Inline: `![alt](/images/your-image.png)`
 
-Images are rendered in place on the post page.
+Images are rendered in place on the post page. The cover appears under the title.
+
+## Series
+
+All parts of a series share the same `series.name`. The blog listing shows the series once and links to part 1.
 
 ## Structure
 
@@ -35,5 +38,3 @@ posts/
 ├── 02-main-content.md
 └── 03-wrap-up.md
 ```
-
-The frontmatter is already filled with the fields expected by the site’s blog collection (`title`, `description`, `language`, `pubDate`, `category`, `series`, `cover`, etc.).

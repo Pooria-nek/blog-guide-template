@@ -27,6 +27,8 @@ Explanation.
 # example command
 ```
 
+![Step illustration](/images/step-1.png)
+
 ## Step 2
 
 More detail and code.
